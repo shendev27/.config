@@ -1,0 +1,10 @@
+# Ignore everything in ~/.config by default; expose only the listed configs.
+/*
+!/.gitignore
+!/ghostty/
+!/helix/
+!/nvim/
+!/zellij/
+
+# Keep local backups out of the repo
+*.bak
